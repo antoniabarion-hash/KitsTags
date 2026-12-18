@@ -1,0 +1,15 @@
+name: Kits
+version: 1.0.0
+main: com.kits.KitsPlugin
+api-version: '26.1'
+depend: [Tagg]
+description: Kits LITE, VIP e MIDIA por tag
+commands:
+  kits:
+    description: Abre o menu de kits
+    usage: /kits
+    permission: kits.use
+permissions:
+  kits.use:
+    description: Usar /kits
+    default: true

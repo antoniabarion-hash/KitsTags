@@ -1,0 +1,18 @@
+name: Tagg
+version: 1.0.0
+main: com.tagg.TaggPlugin
+api-version: '26.1'
+description: Tags personalizadas com beneficios de loja e shards
+commands:
+  tagg:
+    description: Gerencia tags
+    usage: /tagg <criar|excluir|dar|tirar|lista>
+    permission: tagg.admin
+  beneficio:
+    description: Define desconto de uma tag
+    usage: /beneficio <tag> <porcentagem> <shards|loja>
+    permission: tagg.admin
+permissions:
+  tagg.admin:
+    description: Administrar tags
+    default: op
